@@ -1,8 +1,8 @@
 name=LAST REPORT
 exe=LastReport.exe
-size=342741971
+size=345641002
 part=LastReport.zip.001
 part=LastReport.zip.002
 part=LastReport.zip.003
 part=LastReport.zip.004
-sha256=eebe206887f02123e0a9a7399ca126c481a0253c2fd16d78096c4e03f3e588fd
+sha256=b43e8ba1330d379924563e156d81bfaa5dd3c85957fdf7778e7b612303e82af4
