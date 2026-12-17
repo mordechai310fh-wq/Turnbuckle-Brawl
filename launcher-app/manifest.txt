@@ -1,6 +1,6 @@
 name=AIGES Launcher
 exe=AIGES Launcher.exe
-size=146168108
+size=149492618
 part=AIGES-Launcher.zip.001
 part=AIGES-Launcher.zip.002
-sha256=746db8f2546f426336f64a478a0501e1220f8077c79b95d0308ea1499595c986
+sha256=d20e75cdb1ad288c7819d02984f2cd7c775f73f6b72d7c06e16db1006f779c8d
